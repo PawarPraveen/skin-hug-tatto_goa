@@ -1,0 +1,1 @@
+map = "https://maps.google.com/maps?q=15.257273%2C73.9194845&z=17&hl=en"
